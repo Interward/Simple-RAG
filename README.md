@@ -36,3 +36,4 @@ On the ten answerable questions, the right note was ranked first every time (10/
 ## Notes
 
 The documents are fictional and written for this project. The chat model can be changed with the `LLM_MODEL` variable in the notebook, but results (especially the failure cases) depend on the model used.
+
